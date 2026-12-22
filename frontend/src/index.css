@@ -1,1 +1,42 @@
 @import "tailwindcss";
+
+body {
+  min-height: 100svh;
+  background: radial-gradient(ellipse at top left, #e1f3e7, transparent 55%), #fff9ee;
+  color: #13483c;
+}
+
+h1 {
+  font: bold clamp(2.1rem, 5vw, 3.65rem)/1.07 Georgia, serif;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+h2 {
+  @apply text-xl font-bold;
+}
+
+.panel {
+  @apply min-w-0 rounded-3xl border border-emerald-900/10 bg-white p-5 shadow-xl shadow-emerald-950/5 sm:p-8;
+}
+
+input[type="text"], input[name="codigo"], textarea {
+  @apply mt-2 mb-3 block w-full rounded-xl border border-emerald-900/60 bg-stone-50 p-3 placeholder:text-stone-600;
+}
+
+button {
+  cursor: pointer;
+}
+
+.principal {
+  @apply w-full rounded-xl bg-[#047857] px-4 py-3 font-semibold text-white transition-colors hover:bg-emerald-900 active:bg-emerald-950;
+}
+
+:focus-visible:not(h1) {
+  outline: 3px solid #075744;
+  outline-offset: 4px;
+}
+
+[role="alert"]:not(:empty) {
+  @apply mt-3 font-semibold text-red-800;
+}
